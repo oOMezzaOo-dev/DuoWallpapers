@@ -1,12 +1,36 @@
 {
-  "version": 1,
+  "version": 2,
   "categories": [
-    { "id": "nature",     "name": "Nature",     "symbol": "leaf" },
-    { "id": "abstract",   "name": "Abstract",   "symbol": "scribble.variable" },
-    { "id": "space",      "name": "Space",      "symbol": "moon.stars" },
-    { "id": "city",       "name": "City",       "symbol": "building.2" },
-    { "id": "minimal",    "name": "Minimal",    "symbol": "circle.lefthalf.filled" },
-    { "id": "super-hero", "name": "Super Hero", "symbol": "bolt.shield" }
+    {
+      "id": "nature",
+      "name": "Nature",
+      "symbol": "leaf"
+    },
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "symbol": "scribble.variable"
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "symbol": "moon.stars"
+    },
+    {
+      "id": "city",
+      "name": "City",
+      "symbol": "building.2"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "symbol": "circle.lefthalf.filled"
+    },
+    {
+      "id": "super-hero",
+      "name": "Super Hero",
+      "symbol": "bolt.shield"
+    }
   ],
   "wallpapers": [
     {
@@ -17,7 +41,732 @@
       "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/IMG_0171.jpeg",
       "featured": true,
       "addedAt": "2026-12-20",
-      "tags": ["batman", "super", "hero"]
+      "tags": [
+        "batman",
+        "super",
+        "hero"
+      ]
+    },
+    {
+      "id": "alpine-dawn",
+      "title": "Alpine Dawn",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/alpine-dawn.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/alpine-dawn.jpg",
+      "featured": true,
+      "addedAt": "2026-12-23",
+      "tags": [
+        "mountains",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "dusk-ridge",
+      "title": "Dusk Ridge",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/dusk-ridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/dusk-ridge.jpg",
+      "featured": false,
+      "addedAt": "2026-12-21",
+      "tags": [
+        "mountains",
+        "dusk",
+        "purple"
+      ]
+    },
+    {
+      "id": "misty-pines",
+      "title": "Misty Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/misty-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/misty-pines.jpg",
+      "featured": false,
+      "addedAt": "2026-12-19",
+      "tags": [
+        "forest",
+        "fog",
+        "trees"
+      ]
+    },
+    {
+      "id": "golden-hour",
+      "title": "Golden Hour",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/golden-hour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/golden-hour.jpg",
+      "featured": false,
+      "addedAt": "2026-12-17",
+      "tags": [
+        "mountains",
+        "sunset",
+        "warm"
+      ]
+    },
+    {
+      "id": "moonlit-peaks",
+      "title": "Moonlit Peaks",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/moonlit-peaks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/moonlit-peaks.jpg",
+      "featured": false,
+      "addedAt": "2026-12-15",
+      "tags": [
+        "mountains",
+        "night",
+        "moon"
+      ]
+    },
+    {
+      "id": "desert-dunes",
+      "title": "Desert Dunes",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/desert-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/desert-dunes.jpg",
+      "featured": false,
+      "addedAt": "2026-12-13",
+      "tags": [
+        "desert",
+        "sand",
+        "warm"
+      ]
+    },
+    {
+      "id": "midnight-dunes",
+      "title": "Midnight Dunes",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/midnight-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/midnight-dunes.jpg",
+      "featured": false,
+      "addedAt": "2026-12-11",
+      "tags": [
+        "desert",
+        "night",
+        "moon"
+      ]
+    },
+    {
+      "id": "ocean-sunset",
+      "title": "Ocean Sunset",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/ocean-sunset.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/ocean-sunset.jpg",
+      "featured": false,
+      "addedAt": "2026-12-09",
+      "tags": [
+        "ocean",
+        "sunset",
+        "sea"
+      ]
+    },
+    {
+      "id": "teal-lagoon",
+      "title": "Teal Lagoon",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/teal-lagoon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/teal-lagoon.jpg",
+      "featured": false,
+      "addedAt": "2026-12-07",
+      "tags": [
+        "ocean",
+        "tropical",
+        "teal"
+      ]
+    },
+    {
+      "id": "autumn-forest",
+      "title": "Autumn Forest",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/autumn-forest.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/autumn-forest.jpg",
+      "featured": false,
+      "addedAt": "2026-12-05",
+      "tags": [
+        "forest",
+        "autumn",
+        "trees"
+      ]
+    },
+    {
+      "id": "fluid-ink",
+      "title": "Fluid Ink",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/fluid-ink.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/fluid-ink.jpg",
+      "featured": true,
+      "addedAt": "2026-12-22",
+      "tags": [
+        "gradient",
+        "colorful"
+      ]
+    },
+    {
+      "id": "prism-flow",
+      "title": "Prism Flow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/prism-flow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/prism-flow.jpg",
+      "featured": false,
+      "addedAt": "2026-12-20",
+      "tags": [
+        "waves",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "velvet-waves",
+      "title": "Velvet Waves",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/velvet-waves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/velvet-waves.jpg",
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "tags": [
+        "waves",
+        "pink"
+      ]
+    },
+    {
+      "id": "aurora-silk",
+      "title": "Aurora Silk",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/aurora-silk.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/aurora-silk.jpg",
+      "featured": false,
+      "addedAt": "2026-12-16",
+      "tags": [
+        "ribbons",
+        "green"
+      ]
+    },
+    {
+      "id": "candy-glass",
+      "title": "Candy Glass",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/candy-glass.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/candy-glass.jpg",
+      "featured": false,
+      "addedAt": "2026-12-14",
+      "tags": [
+        "pastel",
+        "gradient"
+      ]
+    },
+    {
+      "id": "molten-coral",
+      "title": "Molten Coral",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/molten-coral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/molten-coral.jpg",
+      "featured": false,
+      "addedAt": "2026-12-12",
+      "tags": [
+        "waves",
+        "warm"
+      ]
+    },
+    {
+      "id": "ultraviolet",
+      "title": "Ultraviolet",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/ultraviolet.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/ultraviolet.jpg",
+      "featured": false,
+      "addedAt": "2026-12-10",
+      "tags": [
+        "ribbons",
+        "neon"
+      ]
+    },
+    {
+      "id": "lagoon-drift",
+      "title": "Lagoon Drift",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/lagoon-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/lagoon-drift.jpg",
+      "featured": false,
+      "addedAt": "2026-12-08",
+      "tags": [
+        "gradient",
+        "blue"
+      ]
+    },
+    {
+      "id": "citrus-pop",
+      "title": "Citrus Pop",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/citrus-pop.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/citrus-pop.jpg",
+      "featured": false,
+      "addedAt": "2026-12-06",
+      "tags": [
+        "ribbons",
+        "bright"
+      ]
+    },
+    {
+      "id": "monochrome-flow",
+      "title": "Monochrome Flow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/monochrome-flow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/monochrome-flow.jpg",
+      "featured": false,
+      "addedAt": "2026-12-04",
+      "tags": [
+        "waves",
+        "black",
+        "grey"
+      ]
+    },
+    {
+      "id": "nebula",
+      "title": "Nebula",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/nebula.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/nebula.jpg",
+      "featured": true,
+      "addedAt": "2026-12-21",
+      "tags": [
+        "nebula",
+        "stars",
+        "pink"
+      ]
+    },
+    {
+      "id": "orion-haze",
+      "title": "Orion Haze",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/orion-haze.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/orion-haze.jpg",
+      "featured": false,
+      "addedAt": "2026-12-19",
+      "tags": [
+        "nebula",
+        "stars",
+        "orange"
+      ]
+    },
+    {
+      "id": "ringed-giant",
+      "title": "Ringed Giant",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/ringed-giant.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/ringed-giant.jpg",
+      "featured": false,
+      "addedAt": "2026-12-17",
+      "tags": [
+        "planet",
+        "rings"
+      ]
+    },
+    {
+      "id": "red-dwarf",
+      "title": "Red Dwarf",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/red-dwarf.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/red-dwarf.jpg",
+      "featured": false,
+      "addedAt": "2026-12-15",
+      "tags": [
+        "planet",
+        "red"
+      ]
+    },
+    {
+      "id": "cosmic-dust",
+      "title": "Cosmic Dust",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/cosmic-dust.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/cosmic-dust.jpg",
+      "featured": false,
+      "addedAt": "2026-12-13",
+      "tags": [
+        "nebula",
+        "blue"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "title": "Eclipse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/eclipse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/eclipse.jpg",
+      "featured": false,
+      "addedAt": "2026-12-11",
+      "tags": [
+        "eclipse",
+        "sun",
+        "dark"
+      ]
+    },
+    {
+      "id": "blue-nebula",
+      "title": "Blue Nebula",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/blue-nebula.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/blue-nebula.jpg",
+      "featured": false,
+      "addedAt": "2026-12-09",
+      "tags": [
+        "nebula",
+        "blue",
+        "purple"
+      ]
+    },
+    {
+      "id": "starfield",
+      "title": "Starfield",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/starfield.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/starfield.jpg",
+      "featured": false,
+      "addedAt": "2026-12-07",
+      "tags": [
+        "stars",
+        "milky way"
+      ]
+    },
+    {
+      "id": "twin-moons",
+      "title": "Twin Moons",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/twin-moons.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/twin-moons.jpg",
+      "featured": false,
+      "addedAt": "2026-12-05",
+      "tags": [
+        "moon",
+        "planet"
+      ]
+    },
+    {
+      "id": "galactic-core",
+      "title": "Galactic Core",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/galactic-core.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/galactic-core.jpg",
+      "featured": false,
+      "addedAt": "2026-12-03",
+      "tags": [
+        "galaxy",
+        "stars"
+      ]
+    },
+    {
+      "id": "night-skyline",
+      "title": "Night Skyline",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/night-skyline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/night-skyline.jpg",
+      "featured": true,
+      "addedAt": "2026-12-20",
+      "tags": [
+        "skyline",
+        "night"
+      ]
+    },
+    {
+      "id": "neon-grid",
+      "title": "Neon Grid",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/neon-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/neon-grid.jpg",
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon"
+      ]
+    },
+    {
+      "id": "twilight-city",
+      "title": "Twilight City",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/twilight-city.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/twilight-city.jpg",
+      "featured": false,
+      "addedAt": "2026-12-16",
+      "tags": [
+        "skyline",
+        "sunset"
+      ]
+    },
+    {
+      "id": "harbor-lights",
+      "title": "Harbor Lights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/harbor-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/harbor-lights.jpg",
+      "featured": false,
+      "addedAt": "2026-12-14",
+      "tags": [
+        "skyline",
+        "water",
+        "night"
+      ]
+    },
+    {
+      "id": "midnight-towers",
+      "title": "Midnight Towers",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/midnight-towers.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/midnight-towers.jpg",
+      "featured": false,
+      "addedAt": "2026-12-12",
+      "tags": [
+        "skyline",
+        "dark"
+      ]
+    },
+    {
+      "id": "sunset-boulevard",
+      "title": "Sunset Boulevard",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/sunset-boulevard.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/sunset-boulevard.jpg",
+      "featured": false,
+      "addedAt": "2026-12-10",
+      "tags": [
+        "synthwave",
+        "retro",
+        "orange"
+      ]
+    },
+    {
+      "id": "blue-hour",
+      "title": "Blue Hour",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/blue-hour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/blue-hour.jpg",
+      "featured": false,
+      "addedAt": "2026-12-08",
+      "tags": [
+        "skyline",
+        "water",
+        "blue"
+      ]
+    },
+    {
+      "id": "downtown-glow",
+      "title": "Downtown Glow",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/downtown-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/downtown-glow.jpg",
+      "featured": false,
+      "addedAt": "2026-12-06",
+      "tags": [
+        "skyline",
+        "warm"
+      ]
+    },
+    {
+      "id": "retro-horizon",
+      "title": "Retro Horizon",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/retro-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/retro-horizon.jpg",
+      "featured": false,
+      "addedAt": "2026-12-04",
+      "tags": [
+        "synthwave",
+        "retro",
+        "teal"
+      ]
+    },
+    {
+      "id": "neon-rain",
+      "title": "Neon Rain",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/neon-rain.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/neon-rain.jpg",
+      "featured": false,
+      "addedAt": "2026-12-02",
+      "tags": [
+        "skyline",
+        "rain",
+        "neon"
+      ]
+    },
+    {
+      "id": "paper-fold",
+      "title": "Paper Fold",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/paper-fold.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/paper-fold.jpg",
+      "featured": true,
+      "addedAt": "2026-12-19",
+      "tags": [
+        "clean",
+        "beige"
+      ]
+    },
+    {
+      "id": "halftone",
+      "title": "Halftone",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/halftone.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/halftone.jpg",
+      "featured": false,
+      "addedAt": "2026-12-17",
+      "tags": [
+        "dots",
+        "black"
+      ]
+    },
+    {
+      "id": "concentric",
+      "title": "Concentric",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/concentric.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/concentric.jpg",
+      "featured": false,
+      "addedAt": "2026-12-15",
+      "tags": [
+        "circles",
+        "navy"
+      ]
+    },
+    {
+      "id": "single-sun",
+      "title": "Single Sun",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/single-sun.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/single-sun.jpg",
+      "featured": false,
+      "addedAt": "2026-12-13",
+      "tags": [
+        "sun",
+        "warm"
+      ]
+    },
+    {
+      "id": "diagonal-stripes",
+      "title": "Diagonal Stripes",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/diagonal-stripes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/diagonal-stripes.jpg",
+      "featured": false,
+      "addedAt": "2026-12-11",
+      "tags": [
+        "stripes",
+        "teal"
+      ]
+    },
+    {
+      "id": "arc-stack",
+      "title": "Arc Stack",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/arc-stack.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/arc-stack.jpg",
+      "featured": false,
+      "addedAt": "2026-12-09",
+      "tags": [
+        "arcs",
+        "earthy"
+      ]
+    },
+    {
+      "id": "duo-tone",
+      "title": "Duo Tone",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/duo-tone.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/duo-tone.jpg",
+      "featured": false,
+      "addedAt": "2026-12-07",
+      "tags": [
+        "split",
+        "black",
+        "white"
+      ]
+    },
+    {
+      "id": "soft-pebbles",
+      "title": "Soft Pebbles",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/soft-pebbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/soft-pebbles.jpg",
+      "featured": false,
+      "addedAt": "2026-12-05",
+      "tags": [
+        "pastel",
+        "shapes"
+      ]
+    },
+    {
+      "id": "horizon-line",
+      "title": "Horizon Line",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/horizon-line.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/horizon-line.jpg",
+      "featured": false,
+      "addedAt": "2026-12-03",
+      "tags": [
+        "line",
+        "red"
+      ]
+    },
+    {
+      "id": "grid-lines",
+      "title": "Grid Lines",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/grid-lines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/images/thumbs/grid-lines.jpg",
+      "featured": false,
+      "addedAt": "2026-12-01",
+      "tags": [
+        "grid",
+        "dark"
+      ]
     }
   ]
 }
