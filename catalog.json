@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "nature",   "name": "Nature",   "symbol": "leaf" },
+    { "id": "abstract", "name": "Abstract", "symbol": "scribble.variable" },
+    { "id": "space",    "name": "Space",    "symbol": "moon.stars" },
+    { "id": "city",     "name": "City",     "symbol": "building.2" },
+    { "id": "minimal",  "name": "Minimal",  "symbol": "circle.lefthalf.filled" }
+  ],
+  "wallpapers": [
+    {
+      "id": "alpine-dawn",
+      "title": "Alpine Dawn",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/alpine-dawn/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/alpine-dawn/714/502",
+      "featured": true,
+      "addedAt": "2026-12-20",
+      "tags": ["mountains", "sunrise"]
+    },
+    {
+      "id": "coastline",
+      "title": "Coastline",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/coastline/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/coastline/714/502",
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "tags": ["ocean", "beach"]
+    },
+    {
+      "id": "fluid-ink",
+      "title": "Fluid Ink",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/fluid-ink/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/fluid-ink/714/502",
+      "featured": true,
+      "addedAt": "2026-12-15",
+      "tags": ["colorful"]
+    },
+    {
+      "id": "prism",
+      "title": "Prism",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/prism/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/prism/714/502",
+      "featured": false,
+      "addedAt": "2026-12-01",
+      "tags": ["light"]
+    },
+    {
+      "id": "nebula",
+      "title": "Nebula",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/nebula/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/nebula/714/502",
+      "featured": true,
+      "addedAt": "2026-12-22",
+      "tags": ["stars", "galaxy"]
+    },
+    {
+      "id": "orbit",
+      "title": "Orbit",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/orbit/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/orbit/714/502",
+      "featured": false,
+      "addedAt": "2026-11-28",
+      "tags": ["planet"]
+    },
+    {
+      "id": "night-grid",
+      "title": "Night Grid",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/night-grid/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/night-grid/714/502",
+      "featured": false,
+      "addedAt": "2026-12-10",
+      "tags": ["lights", "urban"]
+    },
+    {
+      "id": "skyline",
+      "title": "Skyline",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/skyline/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/skyline/714/502",
+      "featured": false,
+      "addedAt": "2026-11-20",
+      "tags": ["buildings"]
+    },
+    {
+      "id": "paper-fold",
+      "title": "Paper Fold",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/paper-fold/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/paper-fold/714/502",
+      "featured": false,
+      "addedAt": "2026-12-21",
+      "tags": ["clean", "white"]
+    },
+    {
+      "id": "halftone",
+      "title": "Halftone",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://picsum.photos/seed/halftone/2853/2007",
+      "thumbnailURL": "https://picsum.photos/seed/halftone/714/502",
+      "featured": false,
+      "addedAt": "2026-11-15",
+      "tags": ["dots"]
+    }
+  ]
+}
