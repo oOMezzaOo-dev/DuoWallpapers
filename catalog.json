@@ -1,24 +1,23 @@
 {
   "version": 1,
   "categories": [
-    { "id": "nature",   "name": "Nature",   "symbol": "leaf" },
-    { "id": "abstract", "name": "Abstract", "symbol": "scribble.variable" },
-    { "id": "space",    "name": "Space",    "symbol": "moon.stars" },
-    { "id": "city",     "name": "City",     "symbol": "building.2" },
-    { "id": "minimal",  "name": "Minimal",  "symbol": "circle.lefthalf.filled" }
-    { "id": "super-hero",  "name": "Super Hero",  "symbol": "circle.lefthalf.filled" }
+    { "id": "nature",     "name": "Nature",     "symbol": "leaf" },
+    { "id": "abstract",   "name": "Abstract",   "symbol": "scribble.variable" },
+    { "id": "space",      "name": "Space",      "symbol": "moon.stars" },
+    { "id": "city",       "name": "City",       "symbol": "building.2" },
+    { "id": "minimal",    "name": "Minimal",    "symbol": "circle.lefthalf.filled" },
+    { "id": "super-hero", "name": "Super Hero", "symbol": "bolt.shield" }
   ],
   "wallpapers": [
     {
       "id": "batman-1",
       "title": "Batman 1",
-      "category": "Super Hero",
+      "category": "super-hero",
       "author": "DuoWallpaper",
-      "innerURL": "https://github.com/oOMezzaOo-dev/DuoWallpapers/blob/main/IMG_0171.jpeg",
-      "thumbnailURL": "https://github.com/oOMezzaOo-dev/DuoWallpapers/blob/main/IMG_0171.jpeg",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/IMG_0171.jpeg",
       "featured": true,
       "addedAt": "2026-12-20",
-      "tags": ["batman", "super","hero"]
+      "tags": ["batman", "super", "hero"]
     }
   ]
 }
