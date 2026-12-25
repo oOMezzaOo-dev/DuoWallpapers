@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "categories": [
     {
       "id": "nature",
@@ -30,6 +30,11 @@
       "id": "super-hero",
       "name": "Super Hero",
       "symbol": "bolt.shield"
+    },
+    {
+      "id": "apps",
+      "name": "Apps",
+      "symbol": "apps.iphone"
     }
   ],
   "wallpapers": [
@@ -1516,6 +1521,156 @@
         "space",
         "horizon",
         "black hole"
+      ]
+    },
+    {
+      "id": "apps-glass-garden",
+      "title": "Glass Garden",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-garden.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-garden-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "glass"
+      ]
+    },
+    {
+      "id": "apps-sunrise-apps",
+      "title": "Sunrise Apps",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-apps.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-apps-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "sunset"
+      ]
+    },
+    {
+      "id": "apps-deep-blue-dock",
+      "title": "Deep Blue Dock",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-deep-blue-dock.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-deep-blue-dock-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "ocean"
+      ]
+    },
+    {
+      "id": "apps-lavender-launch",
+      "title": "Lavender Launch",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-launch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-launch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "pastel"
+      ]
+    },
+    {
+      "id": "apps-mint-condition",
+      "title": "Mint Condition",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-condition.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-condition-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "green"
+      ]
+    },
+    {
+      "id": "apps-candy-icons",
+      "title": "Candy Icons",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-icons.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-icons-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "colorful"
+      ]
+    },
+    {
+      "id": "apps-midnight-apps",
+      "title": "Midnight Apps",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-apps.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-apps-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "dark"
+      ]
+    },
+    {
+      "id": "apps-citrus-screen",
+      "title": "Citrus Screen",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-citrus-screen.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-citrus-screen-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "yellow"
+      ]
+    },
+    {
+      "id": "apps-berry-badges",
+      "title": "Berry Badges",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-badges.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-badges-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "pink"
+      ]
+    },
+    {
+      "id": "apps-graphite-grid",
+      "title": "Graphite Grid",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "apps",
+        "icons",
+        "minimal"
       ]
     }
   ]
