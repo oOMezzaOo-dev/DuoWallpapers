@@ -16,7 +16,7 @@ information the app uses, why, and the choices you have.
 ## Information stored on your device
 
 The app stores the following on your iPhone. It isn't sent to us:
-Å
+
 - Your favourite wallpapers
 - Your token balance and the wallpapers you've unlocked
 - Your settings (for example, the clock preview and new-wallpaper alerts)
