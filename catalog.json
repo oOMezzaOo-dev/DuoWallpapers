@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "categories": [
     {
       "id": "nature",
@@ -766,6 +766,756 @@
       "tags": [
         "grid",
         "dark"
+      ]
+    },
+    {
+      "id": "space-ember-orbit",
+      "title": "Ember Orbit",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ember-orbit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ember-orbit-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "planet",
+        "rings"
+      ]
+    },
+    {
+      "id": "space-copper-dunes",
+      "title": "Copper Dunes",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-copper-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-copper-dunes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "dunes",
+        "planet"
+      ]
+    },
+    {
+      "id": "space-saturn-drift",
+      "title": "Saturn Drift",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-saturn-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-saturn-drift-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "rings",
+        "saturn"
+      ]
+    },
+    {
+      "id": "space-paper-moon",
+      "title": "Paper Moon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-paper-moon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-paper-moon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "moon",
+        "paper"
+      ]
+    },
+    {
+      "id": "space-nebula-shore",
+      "title": "Nebula Shore",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-nebula-shore.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-nebula-shore-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "nebula",
+        "dunes"
+      ]
+    },
+    {
+      "id": "space-coral-cosmos",
+      "title": "Coral Cosmos",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-coral-cosmos.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-coral-cosmos-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "coral",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-starfall-valley",
+      "title": "Starfall Valley",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-starfall-valley.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-starfall-valley-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "stars",
+        "valley"
+      ]
+    },
+    {
+      "id": "space-golden-ring",
+      "title": "Golden Ring",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-ring.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-ring-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "rings",
+        "gold"
+      ]
+    },
+    {
+      "id": "space-red-horizon",
+      "title": "Red Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-red-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-red-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "mars",
+        "horizon"
+      ]
+    },
+    {
+      "id": "space-mint-galaxy",
+      "title": "Mint Galaxy",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-mint-galaxy.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-mint-galaxy-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "galaxy",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-rose-eclipse",
+      "title": "Rose Eclipse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-rose-eclipse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-rose-eclipse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "eclipse",
+        "pink"
+      ]
+    },
+    {
+      "id": "space-frozen-orbit",
+      "title": "Frozen Orbit",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-orbit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-orbit-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "ice",
+        "orbit"
+      ]
+    },
+    {
+      "id": "space-martian-sands",
+      "title": "Martian Sands",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-martian-sands.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-martian-sands-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "mars",
+        "desert"
+      ]
+    },
+    {
+      "id": "space-lime-lightyear",
+      "title": "Lime Lightyear",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lime-lightyear.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lime-lightyear-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "green",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-amber-tide",
+      "title": "Amber Tide",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-amber-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-amber-tide-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "waves",
+        "planet"
+      ]
+    },
+    {
+      "id": "space-cosmic-reef",
+      "title": "Cosmic Reef",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cosmic-reef.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cosmic-reef-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "coral",
+        "reef"
+      ]
+    },
+    {
+      "id": "space-lunar-ridge",
+      "title": "Lunar Ridge",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lunar-ridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lunar-ridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "moon",
+        "ridge"
+      ]
+    },
+    {
+      "id": "space-solar-wind",
+      "title": "Solar Wind",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-solar-wind.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-solar-wind-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "sun",
+        "waves"
+      ]
+    },
+    {
+      "id": "space-velvet-void",
+      "title": "Velvet Void",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-velvet-void.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-velvet-void-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "dark",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-comet-canyon",
+      "title": "Comet Canyon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-comet-canyon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-comet-canyon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "comet",
+        "canyon"
+      ]
+    },
+    {
+      "id": "space-twin-moons",
+      "title": "Twin Moons",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-twin-moons.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-twin-moons-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "moons",
+        "night"
+      ]
+    },
+    {
+      "id": "space-dust-halo",
+      "title": "Dust Halo",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-dust-halo.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-dust-halo-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "halo",
+        "dunes"
+      ]
+    },
+    {
+      "id": "space-orbit-garden",
+      "title": "Orbit Garden",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-orbit-garden.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-orbit-garden-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "garden",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-ringed-giant",
+      "title": "Ringed Giant",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ringed-giant.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ringed-giant-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "rings",
+        "giant"
+      ]
+    },
+    {
+      "id": "space-astral-bay",
+      "title": "Astral Bay",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-bay.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-bay-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "bay",
+        "stars"
+      ]
+    },
+    {
+      "id": "space-crimson-belt",
+      "title": "Crimson Belt",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-crimson-belt.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-crimson-belt-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "red",
+        "asteroids"
+      ]
+    },
+    {
+      "id": "space-glass-dome",
+      "title": "Glass Dome",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-glass-dome.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-glass-dome-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "dome",
+        "planet"
+      ]
+    },
+    {
+      "id": "space-peach-planet",
+      "title": "Peach Planet",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-peach-planet.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-peach-planet-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "peach",
+        "planet"
+      ]
+    },
+    {
+      "id": "space-midnight-mesa",
+      "title": "Midnight Mesa",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-midnight-mesa.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-midnight-mesa-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "mesa",
+        "night"
+      ]
+    },
+    {
+      "id": "space-star-harbour",
+      "title": "Star Harbour",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-star-harbour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-star-harbour-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "stars",
+        "harbour"
+      ]
+    },
+    {
+      "id": "space-gravity-well",
+      "title": "Gravity Well",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-gravity-well.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-gravity-well-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "gravity",
+        "swirl"
+      ]
+    },
+    {
+      "id": "space-aurora-drift",
+      "title": "Aurora Drift",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-aurora-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-aurora-drift-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "aurora",
+        "waves"
+      ]
+    },
+    {
+      "id": "space-ion-sea",
+      "title": "Ion Sea",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ion-sea.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ion-sea-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "sea",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-meteor-meadow",
+      "title": "Meteor Meadow",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-meteor-meadow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-meteor-meadow-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "meteor",
+        "meadow"
+      ]
+    },
+    {
+      "id": "space-quiet-quasar",
+      "title": "Quiet Quasar",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-quiet-quasar.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-quiet-quasar-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "quasar",
+        "calm"
+      ]
+    },
+    {
+      "id": "space-polar-station",
+      "title": "Polar Station",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-station.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-station-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "ice",
+        "polar"
+      ]
+    },
+    {
+      "id": "space-sunset-saturn",
+      "title": "Sunset Saturn",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-sunset-saturn.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-sunset-saturn-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "saturn",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-moonlit-cones",
+      "title": "Moonlit Cones",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-moonlit-cones.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-moonlit-cones-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "moon",
+        "cones"
+      ]
+    },
+    {
+      "id": "space-celestial-sands",
+      "title": "Celestial Sands",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-celestial-sands.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-celestial-sands-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "sand",
+        "stars"
+      ]
+    },
+    {
+      "id": "space-orbital-bloom",
+      "title": "Orbital Bloom",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-orbital-bloom.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-orbital-bloom-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "bloom",
+        "orbit"
+      ]
+    },
+    {
+      "id": "space-silent-spiral",
+      "title": "Silent Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "spiral",
+        "calm"
+      ]
+    },
+    {
+      "id": "space-deep-field",
+      "title": "Deep Field",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-field.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-field-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "deep",
+        "space"
+      ]
+    },
+    {
+      "id": "space-planet-parade",
+      "title": "Planet Parade",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-planet-parade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-planet-parade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "planets",
+        "parade"
+      ]
+    },
+    {
+      "id": "space-andromeda-dunes",
+      "title": "Andromeda Dunes",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-andromeda-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-andromeda-dunes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "andromeda",
+        "dunes"
+      ]
+    },
+    {
+      "id": "space-cosmic-tide",
+      "title": "Cosmic Tide",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cosmic-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cosmic-tide-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "tide",
+        "waves"
+      ]
+    },
+    {
+      "id": "space-stellar-nest",
+      "title": "Stellar Nest",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-nest.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-nest-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "nest",
+        "stars"
+      ]
+    },
+    {
+      "id": "space-outer-rim",
+      "title": "Outer Rim",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-outer-rim.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-outer-rim-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "rim",
+        "planets"
+      ]
+    },
+    {
+      "id": "space-gas-giant-glow",
+      "title": "Gas Giant Glow",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-gas-giant-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-gas-giant-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "giant",
+        "glow"
+      ]
+    },
+    {
+      "id": "space-starlight-cliffs",
+      "title": "Starlight Cliffs",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-starlight-cliffs.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-starlight-cliffs-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "cliffs",
+        "stars"
+      ]
+    },
+    {
+      "id": "space-event-horizon",
+      "title": "Event Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-event-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-event-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "tags": [
+        "space",
+        "horizon",
+        "black hole"
       ]
     }
   ]
