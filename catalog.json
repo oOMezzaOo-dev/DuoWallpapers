@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "categories": [
     {
       "id": "nature",
@@ -1671,6 +1671,5432 @@
         "apps",
         "icons",
         "minimal"
+      ]
+    },
+    {
+      "id": "nature-twilight-glow",
+      "title": "Twilight Glow",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-mint-marbles",
+      "title": "Mint Marbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-marbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-marbles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "grape"
+      ]
+    },
+    {
+      "id": "space-frozen-rise",
+      "title": "Frozen Rise",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-rise.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-rise-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "amber"
+      ]
+    },
+    {
+      "id": "city-velvet-district",
+      "title": "Velvet District",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-district.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-district-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-sage-tiles",
+      "title": "Sage Tiles",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-tiles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-tiles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-storm-patrol",
+      "title": "Storm Patrol",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-patrol.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-patrol-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-ocean-screen",
+      "title": "Ocean Screen",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-screen.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-screen-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-frosted-grove",
+      "title": "Frosted Grove",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-grove.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-grove-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "night"
+      ]
+    },
+    {
+      "id": "abstract-electric-silk",
+      "title": "Electric Silk",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-silk.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-silk-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "grape"
+      ]
+    },
+    {
+      "id": "space-silent-world",
+      "title": "Silent World",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-world.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-world-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "ice"
+      ]
+    },
+    {
+      "id": "city-golden-waterfront",
+      "title": "Golden Waterfront",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-golden-waterfront.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-golden-waterfront-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "neon"
+      ]
+    },
+    {
+      "id": "minimal-stone-fade",
+      "title": "Stone Fade",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-fade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-fade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "sage"
+      ]
+    },
+    {
+      "id": "hero-omega-knockout",
+      "title": "Omega Knockout",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-omega-knockout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-omega-knockout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-ocean-cluster",
+      "title": "Ocean Cluster",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-cluster.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-cluster-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-sunlit-sea",
+      "title": "Sunlit Sea",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-sea.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-sea-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "green"
+      ]
+    },
+    {
+      "id": "abstract-pastel-swirl",
+      "title": "Pastel Swirl",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-pastel-swirl.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-pastel-swirl-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "ocean"
+      ]
+    },
+    {
+      "id": "space-astral-spiral",
+      "title": "Astral Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "violet"
+      ]
+    },
+    {
+      "id": "city-chrome-harbour",
+      "title": "Chrome Harbour",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-chrome-harbour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-chrome-harbour-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "neon"
+      ]
+    },
+    {
+      "id": "minimal-cool-calm",
+      "title": "Cool Calm",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-cool-calm.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-cool-calm-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "sand"
+      ]
+    },
+    {
+      "id": "hero-steel-saga",
+      "title": "Steel Saga",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-steel-saga.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-steel-saga-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-arctic-cluster",
+      "title": "Arctic Cluster",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-arctic-cluster.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-arctic-cluster-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-copper-dunes",
+      "title": "Copper Dunes",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-dunes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "autumn"
+      ]
+    },
+    {
+      "id": "abstract-neon-pearls",
+      "title": "Neon Pearls",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-pearls.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-pearls-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "electric"
+      ]
+    },
+    {
+      "id": "space-crimson-horizon",
+      "title": "Crimson Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-crimson-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-crimson-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-restless-skyline",
+      "title": "Restless Skyline",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-skyline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-skyline-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-sage-fade",
+      "title": "Sage Fade",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-fade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-fade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-golden-guardian",
+      "title": "Golden Guardian",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-guardian.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-guardian-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-graphite-stack",
+      "title": "Graphite Stack",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-stack.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-stack-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-sunlit-tide",
+      "title": "Sunlit Tide",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-tide-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "autumn"
+      ]
+    },
+    {
+      "id": "abstract-satin-ripples",
+      "title": "Satin Ripples",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-ripples.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-ripples-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "grape"
+      ]
+    },
+    {
+      "id": "space-deep-eclipse",
+      "title": "Deep Eclipse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-eclipse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-eclipse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-restless-docks",
+      "title": "Restless Docks",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-docks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-docks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "plum"
+      ]
+    },
+    {
+      "id": "minimal-chalk-shapes",
+      "title": "Chalk Shapes",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-shapes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-shapes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-neon-watch",
+      "title": "Neon Watch",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-watch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-watch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-cherry-shower",
+      "title": "Cherry Shower",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cherry-shower.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cherry-shower-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-painted-lagoon",
+      "title": "Painted Lagoon",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-painted-lagoon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-painted-lagoon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "arctic"
+      ]
+    },
+    {
+      "id": "abstract-liquid-flow",
+      "title": "Liquid Flow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-liquid-flow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-liquid-flow-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-infinite-rise",
+      "title": "Infinite Rise",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-infinite-rise.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-infinite-rise-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "red"
+      ]
+    },
+    {
+      "id": "city-distant-docks",
+      "title": "Distant Docks",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-docks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-docks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "rain"
+      ]
+    },
+    {
+      "id": "minimal-muted-horizon",
+      "title": "Muted Horizon",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "mint"
+      ]
+    },
+    {
+      "id": "hero-blazing-showdown",
+      "title": "Blazing Showdown",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-showdown.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-showdown-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-graphite-confetti",
+      "title": "Graphite Confetti",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-confetti.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-confetti-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-emerald-lights",
+      "title": "Emerald Lights",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-satin-haze",
+      "title": "Satin Haze",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-haze.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-haze-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "mono"
+      ]
+    },
+    {
+      "id": "space-ancient-eclipse",
+      "title": "Ancient Eclipse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ancient-eclipse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ancient-eclipse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-electric-heights",
+      "title": "Electric Heights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-electric-heights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-electric-heights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-warm-strata",
+      "title": "Warm Strata",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-warm-strata.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-warm-strata-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "sand"
+      ]
+    },
+    {
+      "id": "hero-storm-chapter",
+      "title": "Storm Chapter",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-chapter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-chapter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-graphite-bundle",
+      "title": "Graphite Bundle",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-bundle.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-bundle-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-copper-lights",
+      "title": "Copper Lights",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-glacier-waves",
+      "title": "Glacier Waves",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-waves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-waves-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "forest"
+      ]
+    },
+    {
+      "id": "space-deep-pillars",
+      "title": "Deep Pillars",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-pillars.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-deep-pillars-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "violet"
+      ]
+    },
+    {
+      "id": "city-sleepless-haze",
+      "title": "Sleepless Haze",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-sleepless-haze.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-sleepless-haze-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "plum"
+      ]
+    },
+    {
+      "id": "minimal-bare-strata",
+      "title": "Bare Strata",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-strata.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-strata-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "sun",
+        "retro",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-golden-issue",
+      "title": "Golden Issue",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-issue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-issue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-citrus-stack",
+      "title": "Citrus Stack",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-citrus-stack.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-citrus-stack-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-quiet-drifts",
+      "title": "Quiet Drifts",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-quiet-drifts.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-quiet-drifts-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "arctic"
+      ]
+    },
+    {
+      "id": "abstract-plum-waves",
+      "title": "Plum Waves",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-plum-waves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-plum-waves-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-phantom-world",
+      "title": "Phantom World",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-world.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-world-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "purple"
+      ]
+    },
+    {
+      "id": "city-late-lights",
+      "title": "Late Lights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "rain"
+      ]
+    },
+    {
+      "id": "minimal-ivory-bridge",
+      "title": "Ivory Bridge",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-ivory-bridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-ivory-bridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-rogue-panels",
+      "title": "Rogue Panels",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-rogue-panels.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-rogue-panels-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-midnight-home",
+      "title": "Midnight Home",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-home.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-home-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-silver-pines",
+      "title": "Silver Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-silver-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-silver-pines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "autumn"
+      ]
+    },
+    {
+      "id": "abstract-molten-bloom",
+      "title": "Molten Bloom",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-bloom.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-bloom-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "forest"
+      ]
+    },
+    {
+      "id": "space-polar-galaxy",
+      "title": "Polar Galaxy",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-galaxy.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-galaxy-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "rose"
+      ]
+    },
+    {
+      "id": "city-silver-harbour",
+      "title": "Silver Harbour",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-harbour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-harbour-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "teal"
+      ]
+    },
+    {
+      "id": "minimal-calm-fade",
+      "title": "Calm Fade",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-calm-fade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-calm-fade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-volt-punch",
+      "title": "Volt Punch",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-punch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-punch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-electric-home",
+      "title": "Electric Home",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-home.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-home-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-silent-night",
+      "title": "Silent Night",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-silent-night.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-silent-night-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-ember-folds",
+      "title": "Ember Folds",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ember-folds.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ember-folds-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "ember"
+      ]
+    },
+    {
+      "id": "space-polar-planet",
+      "title": "Polar Planet",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-planet.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-planet-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "red"
+      ]
+    },
+    {
+      "id": "city-lunar-lights",
+      "title": "Lunar Lights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "neon"
+      ]
+    },
+    {
+      "id": "minimal-stone-sun",
+      "title": "Stone Sun",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-sun.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-sun-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-quantum-pulse",
+      "title": "Quantum Pulse",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-pulse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-pulse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-lemon-dock",
+      "title": "Lemon Dock",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lemon-dock.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lemon-dock-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-lunar-summit",
+      "title": "Lunar Summit",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lunar-summit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lunar-summit-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "misty"
+      ]
+    },
+    {
+      "id": "abstract-pastel-marble",
+      "title": "Pastel Marble",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-pastel-marble.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-pastel-marble-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "mono"
+      ]
+    },
+    {
+      "id": "space-violet-horizon",
+      "title": "Violet Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-hazy-skyline",
+      "title": "Hazy Skyline",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-skyline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-skyline-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-dusty-lines",
+      "title": "Dusty Lines",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-lines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-lines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "sun",
+        "retro",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-steel-panels",
+      "title": "Steel Panels",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-steel-panels.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-steel-panels-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-aqua-layout",
+      "title": "Aqua Layout",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-aqua-layout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-aqua-layout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-lunar-range",
+      "title": "Lunar Range",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lunar-range.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lunar-range-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "autumn"
+      ]
+    },
+    {
+      "id": "abstract-neon-flow",
+      "title": "Neon Flow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-flow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-flow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "electric"
+      ]
+    },
+    {
+      "id": "space-distant-nebula",
+      "title": "Distant Nebula",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-distant-nebula.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-distant-nebula-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "crimson"
+      ]
+    },
+    {
+      "id": "city-neon-harbour",
+      "title": "Neon Harbour",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-neon-harbour.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-neon-harbour-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "blue"
+      ]
+    },
+    {
+      "id": "minimal-sand-curves",
+      "title": "Sand Curves",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-curves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-curves-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-neon-blast",
+      "title": "Neon Blast",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-blast.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-blast-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-cotton-grid",
+      "title": "Cotton Grid",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cotton-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cotton-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-copper-timberline",
+      "title": "Copper Timberline",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-timberline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-copper-timberline-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "golden"
+      ]
+    },
+    {
+      "id": "abstract-prism-ink",
+      "title": "Prism Ink",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-ink.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-ink-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "coral"
+      ]
+    },
+    {
+      "id": "space-ancient-singularity",
+      "title": "Ancient Singularity",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ancient-singularity.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-ancient-singularity-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-hazy-docks",
+      "title": "Hazy Docks",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-docks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-docks-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "blue"
+      ]
+    },
+    {
+      "id": "minimal-still-fade",
+      "title": "Still Fade",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-fade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-fade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "mint"
+      ]
+    },
+    {
+      "id": "hero-blazing-insignia",
+      "title": "Blazing Insignia",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-insignia.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-insignia-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-neon-shower",
+      "title": "Neon Shower",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-shower.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-shower-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-frosted-sea",
+      "title": "Frosted Sea",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-sea.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-sea-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "dusk"
+      ]
+    },
+    {
+      "id": "abstract-indigo-spheres",
+      "title": "Indigo Spheres",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-spheres.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-spheres-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "ocean"
+      ]
+    },
+    {
+      "id": "space-radiant-singularity",
+      "title": "Radiant Singularity",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-radiant-singularity.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-radiant-singularity-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-distant-bokeh",
+      "title": "Distant Bokeh",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-bokeh.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-bokeh-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "blue"
+      ]
+    },
+    {
+      "id": "minimal-pale-sun",
+      "title": "Pale Sun",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-sun.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-sun-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "blush"
+      ]
+    },
+    {
+      "id": "hero-titan-strike",
+      "title": "Titan Strike",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-strike.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-strike-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-aqua-stack",
+      "title": "Aqua Stack",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-aqua-stack.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-aqua-stack-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-amber-pines",
+      "title": "Amber Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-amber-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-amber-pines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "green"
+      ]
+    },
+    {
+      "id": "abstract-opal-lava",
+      "title": "Opal Lava",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-lava.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-lava-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "forest"
+      ]
+    },
+    {
+      "id": "space-emerald-galaxy",
+      "title": "Emerald Galaxy",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-galaxy.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-galaxy-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "rose"
+      ]
+    },
+    {
+      "id": "city-restless-bokeh",
+      "title": "Restless Bokeh",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-bokeh.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-bokeh-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "neon"
+      ]
+    },
+    {
+      "id": "minimal-quiet-stripes",
+      "title": "Quiet Stripes",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-quiet-stripes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-quiet-stripes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-midnight-impact",
+      "title": "Midnight Impact",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-midnight-impact.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-midnight-impact-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-lavender-dock",
+      "title": "Lavender Dock",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-dock.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-dock-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-hazy-desert",
+      "title": "Hazy Desert",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hazy-desert.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hazy-desert-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "golden"
+      ]
+    },
+    {
+      "id": "abstract-mint-glow",
+      "title": "Mint Glow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-emerald-horizon",
+      "title": "Emerald Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "green"
+      ]
+    },
+    {
+      "id": "city-velvet-marina",
+      "title": "Velvet Marina",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-marina.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-marina-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "neon"
+      ]
+    },
+    {
+      "id": "minimal-sand-shapes",
+      "title": "Sand Shapes",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-shapes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-shapes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-blazing-watch",
+      "title": "Blazing Watch",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-watch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-blazing-watch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-arctic-dock",
+      "title": "Arctic Dock",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-arctic-dock.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-arctic-dock-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-emerald-desert",
+      "title": "Emerald Desert",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-desert.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-desert-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "dusk"
+      ]
+    },
+    {
+      "id": "abstract-satin-bubbles",
+      "title": "Satin Bubbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-bubbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-satin-bubbles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "coral"
+      ]
+    },
+    {
+      "id": "space-emerald-sphere",
+      "title": "Emerald Sphere",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-sphere.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-sphere-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "rings",
+        "amber"
+      ]
+    },
+    {
+      "id": "city-electric-waterfront",
+      "title": "Electric Waterfront",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-electric-waterfront.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-electric-waterfront-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "teal"
+      ]
+    },
+    {
+      "id": "minimal-still-rise",
+      "title": "Still Rise",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-rise.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-rise-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "sand"
+      ]
+    },
+    {
+      "id": "hero-golden-patrol",
+      "title": "Golden Patrol",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-patrol.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-patrol-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-glass-scatter",
+      "title": "Glass Scatter",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-scatter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-scatter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-twilight-desert",
+      "title": "Twilight Desert",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-desert.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-desert-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "green"
+      ]
+    },
+    {
+      "id": "abstract-prism-glow",
+      "title": "Prism Glow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "ocean"
+      ]
+    },
+    {
+      "id": "space-burning-expanse",
+      "title": "Burning Expanse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-expanse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-expanse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "emerald"
+      ]
+    },
+    {
+      "id": "city-midnight-avenue",
+      "title": "Midnight Avenue",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-midnight-avenue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-midnight-avenue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-linen-strata",
+      "title": "Linen Strata",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-linen-strata.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-linen-strata-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-shadow-saga",
+      "title": "Shadow Saga",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-saga.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-saga-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-graphite-swarm",
+      "title": "Graphite Swarm",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-swarm.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-swarm-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-velvet-range",
+      "title": "Velvet Range",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-range.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-range-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "dusk"
+      ]
+    },
+    {
+      "id": "abstract-glacier-swirl",
+      "title": "Glacier Swirl",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-swirl.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-swirl-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "ember"
+      ]
+    },
+    {
+      "id": "space-golden-plains",
+      "title": "Golden Plains",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-plains.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-plains-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "ice"
+      ]
+    },
+    {
+      "id": "city-amber-rooftops",
+      "title": "Amber Rooftops",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-amber-rooftops.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-amber-rooftops-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-pale-rainbow",
+      "title": "Pale Rainbow",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-rainbow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-rainbow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "sage"
+      ]
+    },
+    {
+      "id": "hero-atomic-beam",
+      "title": "Atomic Beam",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-beam.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-beam-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-berry-bundle",
+      "title": "Berry Bundle",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-bundle.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-bundle-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-misty-sky",
+      "title": "Misty Sky",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-sky.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-sky-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-prism-orbs",
+      "title": "Prism Orbs",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-orbs.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-orbs-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "mono"
+      ]
+    },
+    {
+      "id": "space-phantom-singularity",
+      "title": "Phantom Singularity",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-singularity.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-singularity-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-silver-haze",
+      "title": "Silver Haze",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-haze.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-haze-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "rain"
+      ]
+    },
+    {
+      "id": "minimal-still-gradient",
+      "title": "Still Gradient",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-gradient.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-still-gradient-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-crimson-insignia",
+      "title": "Crimson Insignia",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-insignia.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-insignia-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-sunrise-pop",
+      "title": "Sunrise Pop",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-pop.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-pop-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-frosted-lights",
+      "title": "Frosted Lights",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-cosmic-threads",
+      "title": "Cosmic Threads",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-threads.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-threads-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "ocean"
+      ]
+    },
+    {
+      "id": "space-violet-veil",
+      "title": "Violet Veil",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-veil.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-veil-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "teal"
+      ]
+    },
+    {
+      "id": "city-cobalt-boulevard",
+      "title": "Cobalt Boulevard",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-boulevard.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-boulevard-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-chalk-rise",
+      "title": "Chalk Rise",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-rise.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-rise-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-atomic-insignia",
+      "title": "Atomic Insignia",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-insignia.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-insignia-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-peach-grid",
+      "title": "Peach Grid",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-peach-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-peach-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-frosted-sands",
+      "title": "Frosted Sands",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-sands.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-sands-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "night"
+      ]
+    },
+    {
+      "id": "abstract-opal-marble",
+      "title": "Opal Marble",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-marble.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-marble-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "electric"
+      ]
+    },
+    {
+      "id": "space-stellar-orb",
+      "title": "Stellar Orb",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-orb.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-orb-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "teal"
+      ]
+    },
+    {
+      "id": "city-restless-arcade",
+      "title": "Restless Arcade",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-arcade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-restless-arcade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-bare-bridge",
+      "title": "Bare Bridge",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-bridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-bridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-crimson-guardian",
+      "title": "Crimson Guardian",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-guardian.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-guardian-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-berry-pile",
+      "title": "Berry Pile",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-pile.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-berry-pile-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-twilight-range",
+      "title": "Twilight Range",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-range.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-range-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "green"
+      ]
+    },
+    {
+      "id": "abstract-citrus-currents",
+      "title": "Citrus Currents",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-citrus-currents.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-citrus-currents-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "coral"
+      ]
+    },
+    {
+      "id": "space-sapphire-outpost",
+      "title": "Sapphire Outpost",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-sapphire-outpost.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-sapphire-outpost-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "red"
+      ]
+    },
+    {
+      "id": "city-amber-arcade",
+      "title": "Amber Arcade",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-amber-arcade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-amber-arcade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-quiet-lines",
+      "title": "Quiet Lines",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-quiet-lines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-quiet-lines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "sun",
+        "retro",
+        "sage"
+      ]
+    },
+    {
+      "id": "hero-hyper-charge",
+      "title": "Hyper Charge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-charge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-charge-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-mint-layout",
+      "title": "Mint Layout",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-layout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-layout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-quiet-ridge",
+      "title": "Quiet Ridge",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-quiet-ridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-quiet-ridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "dawn"
+      ]
+    },
+    {
+      "id": "abstract-electric-agate",
+      "title": "Electric Agate",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-agate.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-agate-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "grape"
+      ]
+    },
+    {
+      "id": "space-golden-planet",
+      "title": "Golden Planet",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-planet.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-planet-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "rings",
+        "ice"
+      ]
+    },
+    {
+      "id": "city-hazy-avenue",
+      "title": "Hazy Avenue",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-avenue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-avenue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-stone-tiles",
+      "title": "Stone Tiles",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-tiles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-stone-tiles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-storm-watch",
+      "title": "Storm Watch",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-watch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-watch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-ocean-shower",
+      "title": "Ocean Shower",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-shower.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-shower-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-crimson-aurora",
+      "title": "Crimson Aurora",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-aurora.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-aurora-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-cosmic-bubbles",
+      "title": "Cosmic Bubbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-bubbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-bubbles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "forest"
+      ]
+    },
+    {
+      "id": "space-silent-plains",
+      "title": "Silent Plains",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-plains.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-plains-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "purple"
+      ]
+    },
+    {
+      "id": "city-late-boulevard",
+      "title": "Late Boulevard",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-boulevard.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-boulevard-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-sage-noon",
+      "title": "Sage Noon",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-noon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-noon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-titan-showdown",
+      "title": "Titan Showdown",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-showdown.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-showdown-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-electric-confetti",
+      "title": "Electric Confetti",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-confetti.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-confetti-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-misty-pines",
+      "title": "Misty Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-pines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "dawn"
+      ]
+    },
+    {
+      "id": "abstract-tidal-mist",
+      "title": "Tidal Mist",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-tidal-mist.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-tidal-mist-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "electric"
+      ]
+    },
+    {
+      "id": "space-astral-world",
+      "title": "Astral World",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-world.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-world-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "rings",
+        "green"
+      ]
+    },
+    {
+      "id": "city-hazy-waterfront",
+      "title": "Hazy Waterfront",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-waterfront.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-waterfront-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "rain"
+      ]
+    },
+    {
+      "id": "minimal-oat-forms",
+      "title": "Oat Forms",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-oat-forms.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-oat-forms-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "sage"
+      ]
+    },
+    {
+      "id": "hero-crimson-panels",
+      "title": "Crimson Panels",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-panels.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-panels-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-electric-bundle",
+      "title": "Electric Bundle",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-bundle.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-bundle-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-twilight-timberline",
+      "title": "Twilight Timberline",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-timberline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-twilight-timberline-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "ocean"
+      ]
+    },
+    {
+      "id": "abstract-liquid-marble",
+      "title": "Liquid Marble",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-liquid-marble.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-liquid-marble-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-radiant-world",
+      "title": "Radiant World",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-radiant-world.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-radiant-world-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "rings",
+        "red"
+      ]
+    },
+    {
+      "id": "city-lunar-boulevard",
+      "title": "Lunar Boulevard",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-boulevard.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-boulevard-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-bare-curves",
+      "title": "Bare Curves",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-curves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-curves-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "blush"
+      ]
+    },
+    {
+      "id": "hero-storm-surge",
+      "title": "Storm Surge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-surge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-storm-surge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-graphite-scatter",
+      "title": "Graphite Scatter",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-scatter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-graphite-scatter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-golden-ridge",
+      "title": "Golden Ridge",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-ridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-ridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "night"
+      ]
+    },
+    {
+      "id": "abstract-opal-glow",
+      "title": "Opal Glow",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "ember"
+      ]
+    },
+    {
+      "id": "space-phantom-crater",
+      "title": "Phantom Crater",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-crater.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-phantom-crater-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "teal"
+      ]
+    },
+    {
+      "id": "city-late-rooftops",
+      "title": "Late Rooftops",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-rooftops.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-rooftops-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-sand-blocks",
+      "title": "Sand Blocks",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-blocks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sand-blocks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-cosmic-strike",
+      "title": "Cosmic Strike",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-cosmic-strike.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-cosmic-strike-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-ocean-pop",
+      "title": "Ocean Pop",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-pop.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-ocean-pop-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-hidden-dunes",
+      "title": "Hidden Dunes",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-dunes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "pastel"
+      ]
+    },
+    {
+      "id": "abstract-ultra-mist",
+      "title": "Ultra Mist",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ultra-mist.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ultra-mist-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "lagoon"
+      ]
+    },
+    {
+      "id": "space-frozen-abyss",
+      "title": "Frozen Abyss",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-abyss.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-abyss-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-silver-rooftops",
+      "title": "Silver Rooftops",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-rooftops.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-silver-rooftops-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-soft-blur",
+      "title": "Soft Blur",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-blur.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-blur-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-solar-badge",
+      "title": "Solar Badge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-solar-badge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-solar-badge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-midnight-cloud",
+      "title": "Midnight Cloud",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-cloud.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-cloud-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-northern-sands",
+      "title": "Northern Sands",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-northern-sands.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-northern-sands-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "ocean"
+      ]
+    },
+    {
+      "id": "abstract-molten-tides",
+      "title": "Molten Tides",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-tides.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-tides-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "mono"
+      ]
+    },
+    {
+      "id": "space-cobalt-pinwheel",
+      "title": "Cobalt Pinwheel",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cobalt-pinwheel.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cobalt-pinwheel-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "ember"
+      ]
+    },
+    {
+      "id": "city-late-grid",
+      "title": "Late Grid",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-simple-dawn",
+      "title": "Simple Dawn",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-simple-dawn.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-simple-dawn-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-volt-pulse",
+      "title": "Volt Pulse",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-pulse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-pulse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-glass-bundle",
+      "title": "Glass Bundle",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-bundle.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-glass-bundle-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "graphite"
+      ]
+    },
+    {
+      "id": "nature-sunlit-pines",
+      "title": "Sunlit Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-sunlit-pines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "arctic"
+      ]
+    },
+    {
+      "id": "abstract-cosmic-folds",
+      "title": "Cosmic Folds",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-folds.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-folds-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "ocean"
+      ]
+    },
+    {
+      "id": "space-golden-expanse",
+      "title": "Golden Expanse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-expanse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-expanse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "violet"
+      ]
+    },
+    {
+      "id": "city-cobalt-avenue",
+      "title": "Cobalt Avenue",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-avenue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-avenue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-chalk-tiles",
+      "title": "Chalk Tiles",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-tiles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-tiles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "mint"
+      ]
+    },
+    {
+      "id": "hero-golden-charge",
+      "title": "Golden Charge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-charge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-golden-charge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-lavender-swarm",
+      "title": "Lavender Swarm",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-swarm.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-swarm-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-frosted-pines",
+      "title": "Frosted Pines",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-pines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-pines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "pastel"
+      ]
+    },
+    {
+      "id": "abstract-plum-threads",
+      "title": "Plum Threads",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-plum-threads.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-plum-threads-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "lagoon"
+      ]
+    },
+    {
+      "id": "space-silent-nebula",
+      "title": "Silent Nebula",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-nebula.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-silent-nebula-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "rose"
+      ]
+    },
+    {
+      "id": "city-distant-rooftops",
+      "title": "Distant Rooftops",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-rooftops.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-distant-rooftops-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-oat-grid",
+      "title": "Oat Grid",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-oat-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-oat-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "sand"
+      ]
+    },
+    {
+      "id": "hero-shadow-impact",
+      "title": "Shadow Impact",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-impact.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-impact-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-electric-scatter",
+      "title": "Electric Scatter",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-scatter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-electric-scatter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-crimson-sands",
+      "title": "Crimson Sands",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-sands.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-sands-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "misty"
+      ]
+    },
+    {
+      "id": "abstract-tidal-folds",
+      "title": "Tidal Folds",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-tidal-folds.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-tidal-folds-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "lagoon"
+      ]
+    },
+    {
+      "id": "space-frozen-vortex",
+      "title": "Frozen Vortex",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-vortex.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-vortex-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-neon-boulevard",
+      "title": "Neon Boulevard",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-neon-boulevard.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-neon-boulevard-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-bare-calm",
+      "title": "Bare Calm",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-calm.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-calm-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-crimson-badge",
+      "title": "Crimson Badge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-badge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-badge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-coral-bundle",
+      "title": "Coral Bundle",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-coral-bundle.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-coral-bundle-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-distant-tide",
+      "title": "Distant Tide",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-distant-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-distant-tide-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "misty"
+      ]
+    },
+    {
+      "id": "abstract-cosmic-currents",
+      "title": "Cosmic Currents",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-currents.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-cosmic-currents-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-cobalt-horizon",
+      "title": "Cobalt Horizon",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cobalt-horizon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-cobalt-horizon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "planet",
+        "horizon",
+        "purple"
+      ]
+    },
+    {
+      "id": "city-sleepless-nights",
+      "title": "Sleepless Nights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-sleepless-nights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-sleepless-nights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "plum"
+      ]
+    },
+    {
+      "id": "minimal-soft-noon",
+      "title": "Soft Noon",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-noon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-noon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "lilac"
+      ]
+    },
+    {
+      "id": "hero-iron-blast",
+      "title": "Iron Blast",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-iron-blast.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-iron-blast-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-neon-pile",
+      "title": "Neon Pile",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-pile.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-pile-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-velvet-lights",
+      "title": "Velvet Lights",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-prism-drift",
+      "title": "Prism Drift",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-drift-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "ember"
+      ]
+    },
+    {
+      "id": "space-polar-world",
+      "title": "Polar World",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-world.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-world-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-chrome-highway",
+      "title": "Chrome Highway",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-chrome-highway.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-chrome-highway-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-muted-blur",
+      "title": "Muted Blur",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-blur.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-blur-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "blush"
+      ]
+    },
+    {
+      "id": "hero-hyper-saga",
+      "title": "Hyper Saga",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-saga.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-saga-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-candy-cluster",
+      "title": "Candy Cluster",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-cluster.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-cluster-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-crimson-lagoon",
+      "title": "Crimson Lagoon",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-lagoon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-lagoon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "dawn"
+      ]
+    },
+    {
+      "id": "abstract-prism-bloom",
+      "title": "Prism Bloom",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-bloom.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-prism-bloom-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "coral"
+      ]
+    },
+    {
+      "id": "space-burning-orb",
+      "title": "Burning Orb",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-orb.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-orb-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "planet",
+        "rings",
+        "purple"
+      ]
+    },
+    {
+      "id": "city-rainy-grid",
+      "title": "Rainy Grid",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-rainy-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-rainy-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-clay-noon",
+      "title": "Clay Noon",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-clay-noon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-clay-noon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-nova-insignia",
+      "title": "Nova Insignia",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-nova-insignia.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-nova-insignia-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-lavender-home",
+      "title": "Lavender Home",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-home.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-lavender-home-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-wild-sky",
+      "title": "Wild Sky",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-sky.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-sky-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-electric-tides",
+      "title": "Electric Tides",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-tides.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-electric-tides-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "electric"
+      ]
+    },
+    {
+      "id": "space-infinite-spiral",
+      "title": "Infinite Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-infinite-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-infinite-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-downtown-arcade",
+      "title": "Downtown Arcade",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-downtown-arcade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-downtown-arcade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-dusty-slats",
+      "title": "Dusty Slats",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-slats.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-slats-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "sun",
+        "retro",
+        "mint"
+      ]
+    },
+    {
+      "id": "hero-volt-knockout",
+      "title": "Volt Knockout",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-knockout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-volt-knockout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-mint-screen",
+      "title": "Mint Screen",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-screen.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-screen-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-wild-coast",
+      "title": "Wild Coast",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-coast.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-coast-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "pastel"
+      ]
+    },
+    {
+      "id": "abstract-ember-drift",
+      "title": "Ember Drift",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ember-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-ember-drift-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "forest"
+      ]
+    },
+    {
+      "id": "space-violet-expanse",
+      "title": "Violet Expanse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-expanse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-violet-expanse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-velvet-arcade",
+      "title": "Velvet Arcade",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-arcade.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-arcade-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-bare-tiles",
+      "title": "Bare Tiles",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-tiles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-tiles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "blush"
+      ]
+    },
+    {
+      "id": "hero-neon-badge",
+      "title": "Neon Badge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-badge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-badge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-candy-home",
+      "title": "Candy Home",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-home.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-candy-home-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-hidden-timberline",
+      "title": "Hidden Timberline",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-timberline.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-timberline-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "dusk"
+      ]
+    },
+    {
+      "id": "abstract-indigo-orbs",
+      "title": "Indigo Orbs",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-orbs.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-orbs-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-burning-veil",
+      "title": "Burning Veil",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-veil.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-burning-veil-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "crimson"
+      ]
+    },
+    {
+      "id": "city-glass-heights",
+      "title": "Glass Heights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-glass-heights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-glass-heights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "sunset",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "minimal-soft-calm",
+      "title": "Soft Calm",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-calm.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-soft-calm-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "soft",
+        "ring",
+        "terracotta"
+      ]
+    },
+    {
+      "id": "hero-crimson-issue",
+      "title": "Crimson Issue",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-issue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-crimson-issue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-cotton-shower",
+      "title": "Cotton Shower",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cotton-shower.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cotton-shower-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-crimson-summit",
+      "title": "Crimson Summit",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-summit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-crimson-summit-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "arctic"
+      ]
+    },
+    {
+      "id": "abstract-opal-layers",
+      "title": "Opal Layers",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-layers.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-layers-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "coral"
+      ]
+    },
+    {
+      "id": "space-astral-abyss",
+      "title": "Astral Abyss",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-abyss.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-astral-abyss-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-hazy-glow",
+      "title": "Hazy Glow",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "teal"
+      ]
+    },
+    {
+      "id": "minimal-sage-bridge",
+      "title": "Sage Bridge",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-bridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-sage-bridge-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "mint"
+      ]
+    },
+    {
+      "id": "hero-quantum-watch",
+      "title": "Quantum Watch",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-watch.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-watch-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "ice"
+      ]
+    },
+    {
+      "id": "apps-cherry-scatter",
+      "title": "Cherry Scatter",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cherry-scatter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-cherry-scatter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-amber-tide",
+      "title": "Amber Tide",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-amber-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-amber-tide-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "golden"
+      ]
+    },
+    {
+      "id": "abstract-candy-bubbles",
+      "title": "Candy Bubbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-candy-bubbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-candy-bubbles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "ember"
+      ]
+    },
+    {
+      "id": "space-stellar-pinwheel",
+      "title": "Stellar Pinwheel",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-pinwheel.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-stellar-pinwheel-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "teal"
+      ]
+    },
+    {
+      "id": "city-golden-bay",
+      "title": "Golden Bay",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-golden-bay.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-golden-bay-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "plum"
+      ]
+    },
+    {
+      "id": "minimal-clay-rainbow",
+      "title": "Clay Rainbow",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-clay-rainbow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-clay-rainbow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-titan-badge",
+      "title": "Titan Badge",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-badge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-badge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-sunrise-screen",
+      "title": "Sunrise Screen",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-screen.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-screen-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-golden-summit",
+      "title": "Golden Summit",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-summit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-summit-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "pastel"
+      ]
+    },
+    {
+      "id": "abstract-indigo-agate",
+      "title": "Indigo Agate",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-agate.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-indigo-agate-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-hidden-veil",
+      "title": "Hidden Veil",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-hidden-veil.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-hidden-veil-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "teal"
+      ]
+    },
+    {
+      "id": "city-downtown-drive",
+      "title": "Downtown Drive",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-downtown-drive.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-downtown-drive-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-paper-lines",
+      "title": "Paper Lines",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-paper-lines.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-paper-lines-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-neon-beam",
+      "title": "Neon Beam",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-beam.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-beam-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "classic"
+      ]
+    },
+    {
+      "id": "apps-midnight-confetti",
+      "title": "Midnight Confetti",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-confetti.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-confetti-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-frosted-peaks",
+      "title": "Frosted Peaks",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-peaks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-peaks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "golden"
+      ]
+    },
+    {
+      "id": "abstract-opal-marbles",
+      "title": "Opal Marbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-marbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-opal-marbles-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "mint"
+      ]
+    },
+    {
+      "id": "space-frozen-spiral",
+      "title": "Frozen Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "emerald"
+      ]
+    },
+    {
+      "id": "city-hazy-nights",
+      "title": "Hazy Nights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-nights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-nights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "blue"
+      ]
+    },
+    {
+      "id": "minimal-dusty-rainbow",
+      "title": "Dusty Rainbow",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-rainbow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-dusty-rainbow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "sand"
+      ]
+    },
+    {
+      "id": "hero-cosmic-beam",
+      "title": "Cosmic Beam",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-cosmic-beam.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-cosmic-beam-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "energy",
+        "beam",
+        "power",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-neon-scatter",
+      "title": "Neon Scatter",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-scatter.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-scatter-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-hidden-shore",
+      "title": "Hidden Shore",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-shore.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-hidden-shore-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea"
+      ]
+    },
+    {
+      "id": "abstract-glacier-folds",
+      "title": "Glacier Folds",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-folds.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-glacier-folds-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "waves",
+        "layers",
+        "paper",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-polar-spiral",
+      "title": "Polar Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "crimson"
+      ]
+    },
+    {
+      "id": "city-lunar-glow",
+      "title": "Lunar Glow",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-glow.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-lunar-glow-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "plum"
+      ]
+    },
+    {
+      "id": "minimal-linen-bridge",
+      "title": "Linen Bridge",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-linen-bridge.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-linen-bridge-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-shadow-emblem",
+      "title": "Shadow Emblem",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-emblem.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-shadow-emblem-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "neon"
+      ]
+    },
+    {
+      "id": "apps-pastel-layout",
+      "title": "Pastel Layout",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-pastel-layout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-pastel-layout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "aqua"
+      ]
+    },
+    {
+      "id": "nature-golden-lights",
+      "title": "Golden Lights",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-lights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-lights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "aurora",
+        "night",
+        "northern lights"
+      ]
+    },
+    {
+      "id": "abstract-mint-ink",
+      "title": "Mint Ink",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-ink.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-mint-ink-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "marble",
+        "fluid",
+        "lagoon"
+      ]
+    },
+    {
+      "id": "space-polar-eclipse",
+      "title": "Polar Eclipse",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-eclipse.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-polar-eclipse-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-midnight-grid",
+      "title": "Midnight Grid",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-midnight-grid.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-midnight-grid-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "synthwave",
+        "retro",
+        "neon",
+        "grid"
+      ]
+    },
+    {
+      "id": "minimal-bare-forms",
+      "title": "Bare Forms",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-forms.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-bare-forms-thumb.jpg",
+      "featured": true,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "geometric",
+        "bauhaus",
+        "shapes",
+        "ink"
+      ]
+    },
+    {
+      "id": "hero-atomic-showdown",
+      "title": "Atomic Showdown",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-showdown.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-atomic-showdown-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "action",
+        "pop art",
+        "fire"
+      ]
+    },
+    {
+      "id": "apps-neon-cloud",
+      "title": "Neon Cloud",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-cloud.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-neon-cloud-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "nature-wild-tide",
+      "title": "Wild Tide",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-tide.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-wild-tide-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "sea",
+        "night"
+      ]
+    },
+    {
+      "id": "abstract-neon-drift",
+      "title": "Neon Drift",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-drift.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-neon-drift-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "grape"
+      ]
+    },
+    {
+      "id": "space-frozen-pinwheel",
+      "title": "Frozen Pinwheel",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-pinwheel.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-frozen-pinwheel-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "blue"
+      ]
+    },
+    {
+      "id": "city-cobalt-docks",
+      "title": "Cobalt Docks",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-docks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-cobalt-docks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "teal"
+      ]
+    },
+    {
+      "id": "minimal-pale-curves",
+      "title": "Pale Curves",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-curves.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-pale-curves-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "arcs",
+        "rainbow",
+        "boho",
+        "charcoal"
+      ]
+    },
+    {
+      "id": "hero-neon-shield",
+      "title": "Neon Shield",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-shield.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-neon-shield-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "emblem",
+        "shield",
+        "logo",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-mint-confetti",
+      "title": "Mint Confetti",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-confetti.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-mint-confetti-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "scatter",
+        "pastel"
+      ]
+    },
+    {
+      "id": "nature-golden-dunes",
+      "title": "Golden Dunes",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-dunes.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-golden-dunes-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "dunes",
+        "desert",
+        "dawn"
+      ]
+    },
+    {
+      "id": "abstract-velvet-mist",
+      "title": "Velvet Mist",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-velvet-mist.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-velvet-mist-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "gradient",
+        "silk",
+        "sunset"
+      ]
+    },
+    {
+      "id": "space-lonely-vortex",
+      "title": "Lonely Vortex",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lonely-vortex.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lonely-vortex-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "black hole",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "city-late-haze",
+      "title": "Late Haze",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-haze.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-late-haze-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "teal"
+      ]
+    },
+    {
+      "id": "minimal-muted-strata",
+      "title": "Muted Strata",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-strata.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-muted-strata-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "navy"
+      ]
+    },
+    {
+      "id": "hero-quantum-issue",
+      "title": "Quantum Issue",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-issue.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-quantum-issue-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "comic",
+        "panels",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-sunrise-layout",
+      "title": "Sunrise Layout",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-layout.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-layout-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "candy"
+      ]
+    },
+    {
+      "id": "nature-velvet-peaks",
+      "title": "Velvet Peaks",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-peaks.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-velvet-peaks-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountains",
+        "ocean"
+      ]
+    },
+    {
+      "id": "abstract-molten-currents",
+      "title": "Molten Currents",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-currents.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-molten-currents-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "flow",
+        "lines",
+        "mono"
+      ]
+    },
+    {
+      "id": "space-golden-spiral",
+      "title": "Golden Spiral",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-spiral.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-golden-spiral-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "galaxy",
+        "spiral",
+        "emerald"
+      ]
+    },
+    {
+      "id": "city-velvet-nights",
+      "title": "Velvet Nights",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-nights.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-velvet-nights-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "bokeh",
+        "lights",
+        "night",
+        "rain"
+      ]
+    },
+    {
+      "id": "minimal-paper-rays",
+      "title": "Paper Rays",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-paper-rays.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-paper-rays-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "stripes",
+        "bands",
+        "blush"
+      ]
+    },
+    {
+      "id": "hero-hyper-sentinel",
+      "title": "Hyper Sentinel",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-sentinel.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-hyper-sentinel-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "violet"
+      ]
+    },
+    {
+      "id": "apps-sunrise-dock",
+      "title": "Sunrise Dock",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-dock.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-sunrise-dock-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "home screen",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "nature-frosted-canopy",
+      "title": "Frosted Canopy",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-canopy.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-frosted-canopy-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "trees",
+        "misty"
+      ]
+    },
+    {
+      "id": "abstract-candy-marbles",
+      "title": "Candy Marbles",
+      "category": "abstract",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-candy-marbles.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/abstract-candy-marbles-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "orbs",
+        "spheres",
+        "lagoon"
+      ]
+    },
+    {
+      "id": "space-emerald-pillars",
+      "title": "Emerald Pillars",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-pillars.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-emerald-pillars-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "nebula",
+        "stars",
+        "ember"
+      ]
+    },
+    {
+      "id": "city-hazy-bay",
+      "title": "Hazy Bay",
+      "category": "city",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-bay.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/city-hazy-bay-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "skyline",
+        "night",
+        "water",
+        "blue"
+      ]
+    },
+    {
+      "id": "minimal-chalk-noon",
+      "title": "Chalk Noon",
+      "category": "minimal",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-noon.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/minimal-chalk-noon-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "sun",
+        "hills",
+        "flat",
+        "sage"
+      ]
+    },
+    {
+      "id": "hero-titan-vigil",
+      "title": "Titan Vigil",
+      "category": "super-hero",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-vigil.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/hero-titan-vigil-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "hero",
+        "cape",
+        "night",
+        "city",
+        "emerald"
+      ]
+    },
+    {
+      "id": "apps-midnight-cluster",
+      "title": "Midnight Cluster",
+      "category": "apps",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-cluster.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/apps-midnight-cluster-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "apps",
+        "icons",
+        "3d",
+        "sunrise"
       ]
     }
   ]
