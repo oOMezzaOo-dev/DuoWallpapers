@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "categories": [
     {
       "id": "nature",
@@ -7097,6 +7097,102 @@
         "icons",
         "3d",
         "sunrise"
+      ]
+    },
+    {
+      "id": "space-blue-marble",
+      "title": "Blue Marble",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-blue-marble.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-blue-marble-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "earth",
+        "orbit",
+        "clouds",
+        "sunrise"
+      ]
+    },
+    {
+      "id": "space-lunar-dawn",
+      "title": "Lunar Dawn",
+      "category": "space",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lunar-dawn.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/space-lunar-dawn-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "moon",
+        "craters",
+        "horizon",
+        "dark"
+      ]
+    },
+    {
+      "id": "nature-emerald-shoal",
+      "title": "Emerald Shoal",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-shoal.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-emerald-shoal-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "ocean",
+        "aerial",
+        "sand",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "nature-misty-larches",
+      "title": "Misty Larches",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-larches.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-misty-larches-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "forest",
+        "fog",
+        "autumn",
+        "trees"
+      ]
+    },
+    {
+      "id": "nature-moonlit-summit",
+      "title": "Moonlit Summit",
+      "category": "nature",
+      "author": "Humberto Arellano",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-moonlit-summit.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-moonlit-summit-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "mountain",
+        "snow",
+        "monochrome",
+        "night"
+      ]
+    },
+    {
+      "id": "nature-lake-dawn",
+      "title": "Lake Dawn",
+      "category": "nature",
+      "author": "DuoWallpaper",
+      "innerURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lake-dawn.jpg",
+      "thumbnailURL": "https://raw.githubusercontent.com/oOMezzaOo-dev/DuoWallpapers/main/Wallpapers/nature-lake-dawn-thumb.jpg",
+      "featured": false,
+      "addedAt": "2026-12-26",
+      "tags": [
+        "lake",
+        "mountains",
+        "dawn",
+        "reflection"
       ]
     }
   ]
